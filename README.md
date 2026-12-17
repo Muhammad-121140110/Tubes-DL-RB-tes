@@ -92,5 +92,8 @@ Konfigurasi default pelatihan menggunakan *loss* MSE, *optimizer* Adam, *batch s
 ## Referensi
 
 - Y. Liu, H. Wu, J. Wang, and M. Long, *"Non-stationary Transformers: Exploring the Stationarity in Time Series Forecasting,"* *Advances in Neural Information Processing Systems (NeurIPS)*, 2022 (`arXiv:2205.14415`).
-- G. Lai, W.-C. Chang, Y. Yang, and H. Liu, *"Modeling Long- and Short-Term Temporal Patterns with Deep Neural Networks,"* *SIGIR*, 2018 (dataset *Exchange Rate*).
+- G. Lai, W.-C. Chang, Y. Yang, and H. Liu, *"Modeling Long- and Short-Term Temporal Patterns with Deep Neural Networks,"* *SIGIR*, 2018 (dataset *Exchange Rate*)
 ````[cite: 5, 8, 9, 12, 13, 14, 15, 16]
+
+## Link Youtube
+- https://www.youtube.com/watch?v=HOXaIyyDnts
